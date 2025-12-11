@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="/lib/bootstrap.min.css" />
+    
+    <style>
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- CAROUSEL -->
+        <div
+        id="carouselExample"
+        class="carousel slide"
+        data-bs-ride="carousel"
+        data-bs-interval="3000"
+        >
+        <div class="carousel-indicators">
+            <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="0"
+            class="active"
+            ></button>
+            <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="1"
+            ></button>
+            <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="2"
+            ></button>
+        </div>
+        
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="/img/boloian.jpg" class="d-block w-100" alt="bolo ian" />
+            </div>
+            
+            <div class="carousel-item">
+                <img
+                src="/img/cozinha.jpg"
+                class="d-block w-100"
+                alt="cozinha ian"
+                />
+            </div>
+            
+            <div class="carousel-item">
+                <img
+                src="/img/fernandes.jpg"
+                class="d-block w-100"
+                alt="fernandes ian"
+                />
+            </div>
+        </div>
+        
+        <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="prev"
+        >
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    
+    <button
+    class="carousel-control-next"
+    type="button"
+    data-bs-target="#carouselExample"
+    data-bs-slide="next"
+    >
+    <span class="carousel-control-next-icon"></span>
+</button>
+</div>
+
+<!-- CARDS -->
+<div class="row mt-5 g-4"> 
+
+    <div class="col-12 col-md-6 col-lg-4">
+        <div class="card"> <img src="https://placehold.co/600x400" class="card-img-top" alt="Imagem 1">
+            <div class="card-body">
+                <h5 class="card-title">Card 1</h5>
+                <p class="card-text">Exemplo de texto para o card 1.</p>
+                <a href="#" class="btn btn-primary">Visitar</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+        <div class="card">
+            <img src="https://placehold.co/600x400" class="card-img-top" alt="Imagem 2">
+            <div class="card-body">
+                <h5 class="card-title">Card 2</h5>
+                <p class="card-text">Exemplo de texto para o card 2.</p>
+                <a href="#" class="btn btn-primary">Visitar</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+        <div class="card">
+            <img src="https://placehold.co/600x400" class="card-img-top" alt="Imagem 3">
+            <div class="card-body">
+                <h5 class="card-title">Card 3</h5>
+                <p class="card-text">Exemplo de texto para o card 3.</p>
+                <a href="#" class="btn btn-primary">Visitar</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+<script src="/lib/bootstrap.bundle.min.js"></script>
+</body>
+</html>
